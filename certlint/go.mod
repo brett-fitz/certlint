@@ -1,10 +1,10 @@
 module certlint
 
-go 1.21.6
+go 1.25.0
 
 require (
 	github.com/gin-gonic/gin v1.9.1
-	github.com/zmap/zcrypto a1f61fb1661c
+	github.com/zmap/zcrypto v0.0.0-20231219022726-a1f61fb1661c
 	github.com/zmap/zlint/v3 v3.6.0
 )
 
@@ -32,7 +32,7 @@ require (
 	golang.org/x/crypto v0.17.0 // indirect
 	golang.org/x/net v0.17.0 // indirect
 	golang.org/x/sys v0.15.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/protobuf v1.30.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
